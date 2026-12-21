@@ -8,7 +8,7 @@ The Hospital Management System is designed to simplify hospital record managemen
 
 Technologies Used
 
-- Programming Language: Python 3.12
+- Programming Language: Python 
 - Database: MySQL
 - Database Connector: MySQL Connector for Python
 - IDE: Visual Studio Code
